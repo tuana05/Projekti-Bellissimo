@@ -1,0 +1,189 @@
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    background-color: var(--ngjyra-kryesore);
+}
+
+
+.logo img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    list-style: none
+}
+
+.menu a{
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+.menu a :hover {
+    color:#c59b43;
+}
+
+
+.hyrja-kryesore{
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 36px  20px ;
+}
+
+
+.kartela-e-hyrjes {
+    width: 100%;
+    max-width: 430px;
+    background-color: #ffffff;
+    border: 1px solid rgba(92, 22, 36, 0.2);
+    border-top: 5px solid var(#ffffff);
+    border-radius: 10px;
+    padding: 28px 24px;
+    box-shadow: 0 8px 20px rgba (0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    position: relative;
+    z-index: 0;
+}
+
+
+
+.kartela-e-hyrjes h1 {
+    color: var();
+    text-align: center;
+    font-size: 1.8rem;
+}
+
+
+
+.nentitulli-hyrjes {
+    text-align: center;
+    color: #555555;
+    margin-bottom: 6px;
+}
+
+
+
+.forma-hyrjes {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+
+
+.fusha-formes {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+
+
+.fusha-formes label {
+    font-weight: 100%;
+    color: var();
+}
+
+
+
+.fusha-formes input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1.5px solid #cccccc;
+    border-radius: 6px ;
+    font-size: 1rem;
+    font-family: inherit;
+    background-color: var(#FFFDD0);
+    color: var(#1E1E1E);
+}
+
+
+
+.fusha-formes input:focus {
+    outline: none;
+    border-color: var(gold);
+    background-color: #ffffff;
+}
+
+
+
+.butoni-shfaq{
+    align-self: flex-start;
+    padding: 6px 12px;
+    border: 1px solid var(--ngjyra-kryesore);
+    border-radius: 6px;
+    background-color: transparent;
+    color: var(--ngjyra-kryesore);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+
+.butoni-shfaq:hover {
+    background-color: var(gold);
+    border-color: var(gold);
+    color: var(#1E1E1E);
+}
+
+
+
+.mbaj-mend {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+
+
+.butoni-dergo {
+    width: 100%;
+    cursor: pointer;
+}
+ 
+
+.mesazhi-hyrjes {
+    min-height: 20px;
+    text-align: center;
+    font-weight: 600;
+    color: var(--ngjyra-kryesore);
+}
+
+
+
+nderrimi-faqes {
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+
+
+.nderrimi-faqes a {
+    color: var(--ngjyra-kryesore);
+    font-weight: 600;
+}
+
+
+
+@media (max-width: 480px) {
+    .kartela-e-hyrjes {
+        padding: 20px 16px;
+    }
+
+    .kartela-e-hyrjes h1 {
+        font-size: 1.5rem;
+    }
+}

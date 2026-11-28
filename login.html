@@ -1,0 +1,73 @@
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kycu -Bellissimo Restaurant</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="login.css">
+    <script src="login.js" defer></script>
+</head>
+
+<body>
+     <header class="navbar">
+        <figure class="logo">
+            <a href="faqjapare.html">
+               <img src="logo.jpg" alt="Bellissimo logo">
+        </a>
+        </figure>
+        <nav>
+            <ul class="menu">
+                <li><a href="faqjapare.html">Ballina</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">Rreth nesh</a></li>
+                <li><a href="contact.html">Kontakti</a></li>
+                <li><a href="login.html">Kycu</a></li>
+                <li><a href="register.html">Regjistrohu</a></li>
+            </ul>
+        </nav>
+     </header>
+     <main class="hyrja-kryesore">
+        <section class="kartela-e-hyrjes">
+            <h1>Kycu ne llogari</h1>
+            <p class="nentitulli-hyrjes">Mirë se vini përsëri në Bellissimo</p>
+        <form id="forma-hyrjes" class="forma-hyrjes">
+
+          <p class="fusha-formes">
+                <label for="email-hyrjes">Email adresa</label>
+                <input type="email" id="email-hyrjes" name="emailAdresa" placeholder="user@gmail.com" required>
+            </p>
+
+            <p class="fusha-formes">
+                <label for="fjalekalimi-hyrjes">Fjalëkalimi</label>
+                <input type="password" id="fjalekalimi-hyrjes" name="fjalekalimi" placeholder="Shkruani fjalëkalimin" required>
+                <button type="button" id="butoni-shfaq" class="butoni-shfaq">Shfaq</button>
+            </p>
+
+
+            <p class="opsionet-formes">
+                <label class="mbaj-mend">
+                            <input type="checkbox" id="me-mbaj-mend" name="mbajMend">
+                            <span>Më mbaj mend</span>
+                </label>
+            </p>
+
+            <button type="submit" class="btn butoni-dergo">Kycu</button>
+                <p id="mesazhi-hyrjes" class="mesazhi-hyrjes"></p>
+        </form>
+
+      <p class="nderrimi-faqes">
+              Nuk keni llogari? <a href="register.html">Regjistrohuni këtu</a>
+      </p>
+        </section>
+     </main>
+
+     <footer class="footer">
+          <p>&copy;2026 Bellissiomo Restorant </p>
+          <address>
+            Rrugë Nënë Tereza, Prishtinë<br>
+            Email: info@bellisimo.com
+          </address>
+     </footer>
+</body>
+</html>
+
