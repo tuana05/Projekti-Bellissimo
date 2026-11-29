@@ -1,43 +1,45 @@
-.ballina{
+.ballina {
     height: 100vh;
-    background-image: linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)), url('background1.jpg');
+    background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('background1.jpg');
     background-size: cover;
-    background-position: center ;
+    background-position: center;
     display: flex;
     flex-direction: column;
 }
 
-.ballina-content{
+.ballina-content {
     flex: 1;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
-    color: #ffffff;
+    color: #efe6d5;
     padding: 0 20px;
 }
 
-.ballina-content h1{
+.ballina-content h1 {
     font-size: 85px;
     margin-bottom: 15px;
 }
 
-.ballina-content p{
+.ballina-content p {
     font-size: 30px;
     margin-bottom: 30px;
 }
 
-.btn{
-    background-color: #6b1d2f;
-    color: #ffffff;
+.btn {
+    display: inline-block;
+    background-color: #1b3b2b;
+    color: #efe6d5;
+    border: 1.5px solid #c59b43;
     padding: 12px 28px;
     border-radius: 25px;
     text-decoration: none;
     font-weight: 600;
-
 }
 
 .btn:hover {
-    background-color: #4e1422;
+    background-color: #12281d;
+    color: #ffffff;
 }

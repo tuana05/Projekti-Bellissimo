@@ -1,0 +1,83 @@
+<html lang="en">
+     <html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regjistrohu- Bellisimo Restorant</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="register.css"
+</head>
+
+<body>
+    <header class="navbar">
+        <figure class="logo">
+            <a href="faqjapare.html">
+                  <img src="logo.jpg" alt="Bellisimo logo">
+            </a>
+        </figure>
+
+       <nav aria-label="Menyja kryesore">
+           <ul class="menu">
+            <li><a href="faqjapare.html">Ballina</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="rrethnesh.html">Rreth nesh</a></li>
+            <li><a href="kontakti.html">Kontakti</a></li>
+             <li><a href="login.html">Kycu</a></li>
+             <li><a href="register.html">Regjistrohu</a></li>
+           </ul>
+       </nav>
+    </header>
+    
+
+    <main class="regjistrimi-kryesor">
+        <section class="kartela-e-regjistrimit">
+            <h1>Krijo llogari</h1>
+            <p class="nentitulli-regjistrimit">Bëhu pjesë e Bellissimo Restorant</p>
+            <form id="formaRegjistrimit"  class="forma-regjsitrimit" novalidate>
+
+            <fieldset class="fusha-formes">
+                <label form="emri">Emri dhe Mbiemri</label>
+                <input type="text" id="emri" placeholder="Shkruani emrin tuaj">
+            </fieldset>
+
+            <fieldset class="fusha-formes">
+                <label form="emailRegjistrimi">Email adresa</label>
+                <input type="email" id="emailRegjistrimi" placeholder="user@gmail.com">
+            </fieldset>
+
+            <fieldset class="fusha-formes">
+                <label form="telefoni">Numri i telefonit</label>
+                <input type="tel" id="telefoni" placeholder="+383 000 000">
+            </fieldset>
+
+            <fieldset class="fusha-formes">
+                <label form="fjalekalimiRegjistrimi"> Fjalekalimi </label>
+                <input type="password" id="fjalekalimiRegjistrimi" placeholder="Të pakten 6 karaktere">
+            </fieldset>
+
+            <fieldset class="fusha-formes">
+                <label form="konfirmoFjalekalimin">Konfirmo fjalekalimin</label>
+                <input type="password" id="konfirmoFjalekalimin" placeholder="Përsëritni fjalëkalimin">
+            </fieldset>
+
+            
+            <button type="button" id="butoniShfaqRegjistrohu" class="butoni-shfaq">Shfaq fjalëkalimin </button> 
+                <label class="Kushtet">
+                    <input type="checkbox" id="Prano kushtet">
+                    Pranoj kushtet e përdorimit të Bellissimo
+                </label>
+
+            
+            <button type="submit" class="butoni-dergo">Regjistrohu</button>
+            <p id="mesazhiRegjistrimit" class="mesazhi-regjistrimit"></p>
+            </form
+
+            <p class="nderrimi-faqes" >
+                Tashmë keni hapur një llogari? <a href="login.html">Kycuni këtu</a>
+            </p>
+        </section> 
+    </main>
+
+<script src="register.js"></script>
+</body>
+</html>

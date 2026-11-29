@@ -1,0 +1,197 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 40px;
+    background-color: #1b3b2b;
+    border-bottom: 1px solid rgba(239, 230, 213, 0.2);
+}
+
+.logo {
+    margin: 0;
+    padding: 0;
+}
+
+.logo img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #1b3b2b;
+    font-weight: 600;
+}
+
+.menu a:hover {
+    color: #11261b;
+}
+
+.regjistrimi-kryesor {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #efe6d5;
+}
+
+.kartela-e-regjistrimit {
+    width: 100%;
+    max-width: 460px;
+    background-color: #1b3b2b;
+    border: 1px solid rgba(197, 155, 67, 0.45);
+    border-top: 5px solid #c59b43;
+    border-radius: 10px;
+    padding: 28px 40px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.kartela-e-regjistrimit h1 {
+    color: #efe6d5;
+    text-align: center;
+    font-size: 1.8rem;
+    margin: 0;
+}
+
+.nentitulli-regjistrimit {
+    text-align: center;
+    color: #efe6d5;
+    margin: 0 0 6px;
+}
+
+.forma-regjistrimit {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.fusha-formes {
+    border: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.fusha-formes label {
+    font-weight: 600;
+    color: #efe6d5;
+}
+
+.fusha-formes input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1.5px solid #d6c5a5;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: inherit;
+    background-color: #fffdd0;
+    color: #1e1e1e;
+}
+
+.fusha-formes input:focus {
+    outline: none;
+    border-color: #c59b43;
+    background-color: #ffffff;
+}
+
+.butoni-shfaq {
+    align-self: flex-start;
+    padding: 6px 12px;
+    border: 1px solid #efe6d5;
+    border-radius: 6px;
+    background-color: transparent;
+    color: #efe6d5;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.butoni-shfaq:hover {
+    background-color: #efe6d5;
+    border-color: #efe6d5;
+    color: #1b3b2b;
+}
+
+.kushtet {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.95rem;
+    color: #efe6d5;
+    cursor: pointer;
+}
+
+.butoni-dergo {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #efe6d5;
+    color: #1b3b2b;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.butoni-dergo:hover {
+    background-color: #e2d4b7;
+}
+
+.mesazhi-regjistrimit {
+    min-height: 20px;
+    margin: 0;
+    text-align: center;
+    font-weight: 600;
+    color: #efe6d5;
+}
+
+.nderrimi-faqes {
+    margin: 0;
+    text-align: center;
+    font-size: 0.95rem;
+    color: #efe6d5;
+}
+
+.nderrimi-faqes a {
+    color: #c59b43;
+    font-weight: 600;
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        flex-direction: column;
+        gap: 14px;
+        padding: 14px 16px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .kartela-e-regjistrimit {
+        padding: 20px 16px;
+    }
+
+    .kartela-e-regjistrimit h1 {
+        font-size: 1.5rem;
+    }
+}
