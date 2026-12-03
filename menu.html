@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="menu.css">
 </head>
 <body>
+    <script src="menu.js" defer></script>
      <header class="navbar">
             <figure class="logo">
                 <a href="faqjapare.html"><img src="logo.jpg" alt="Bellissimo logo"></a>
@@ -26,6 +27,31 @@
         </header>
     <main>
         <h1>Menuja</h1>
+        <div class="filtrat" role="group" aria-label="Filtro menunë sipas kategorisë">
+    <button type="button" aria-pressed="true">Të gjitha</button>
+    <button type="button" aria-pressed="false">Antipasta</button>
+    <button type="button" aria-pressed="false">Pica</button>
+    <button type="button" aria-pressed="false">Pasta</button>
+    <button type="button" aria-pressed="false">Ëmbëlsira</button>
+    <button type="button" aria-pressed="false">Pije</button>
+</div>
+        <section id="antipasta">
+    <h2>Antipasta</h2>
+
+    <article>
+        <img src="foto/bruskete.jpg" alt="Brusketë me domate dhe borzilok">
+        <h3>Brusketë me domate</h3>
+        <p>Bukë e thekur me domate të freskëta, hudhër, borzilok dhe vaj ulliri.</p>
+        <p>3.50 €</p>
+    </article>
+
+    <article>
+        <img src="foto/caprese.jpg" alt="Sallatë Caprese me domate, mocarela dhe borzilok">
+        <h3>Sallatë Caprese</h3>
+        <p>Domate dhe mocarela të freskëta me borzilok dhe vaj ulliri.</p>
+        <p>4.50 €</p>
+    </article>
+</section>
 
         <section>
             <h2>Pica</h2>
@@ -69,7 +95,75 @@
     <p>6.50 €</p>
 </article>
         </section>
-    </main>
+    
+    <section>
+    <h2>Pasta</h2>
+
+    <article>
+        	<img src="foto/penne-arrabbiata.jpg" alt="Penne me salcë domatesh dhe spec djegës">
+        <h3>Penne Arrabbiata</h3>
+        <p>Penne me salcë domatesh, hudhër dhe spec djegës.</p>
+        <p>6.50 €</p>
+    </article>
+    <article>
+        <img src="foto/spaghetti-carbonara.jpg" alt="Spaghetti Carbonara me pecorino dhe piper të zi">
+    <h3>Spaghetti Carbonara</h3>
+    <p>Spaghetti me vezë, pecorino, guanciale dhe piper të zi.</p>
+    <p>8.00 €</p>
+</article>
+
+<article>
+    <img src="foto/tagliatelle.jpg" alt="Tagliatelle me salcë kremoze dhe kërpudha">
+    <h3>Tagliatelle me kërpudha</h3>
+    <p>Tagliatelle me kërpudha, pana dhe parmixhano.</p>
+    <p>7.50 €</p>
+</article>
+</section>
+<section id="embelsira">
+    <h2>Ëmbëlsira</h2>
+
+    <article>
+        	<img src="foto/tiramisu.jpg" alt="Tiramisu me shtresa kremi dhe kakao">
+        <h3>Tiramisu</h3>
+        <p>Biskota me kafe, krem mascarpone dhe kakao.</p>
+        <p>4.00 €</p>
+    </article>
+
+    <article>
+        	<img src="foto/panna-cotta.jpg" alt="Panna cotta me salcë frutash pylli">
+        <h3>Panna cotta</h3>
+        <p>Krem vaniljeje me salcë frutash pylli.</p>
+        <p>3.50 €</p>
+    </article>
+
+    <article>
+        <img src="foto/gelato.jpg" alt="Akullore me fëstëkë të grimcuar">
+        <h3>Gelato me fëstëk</h3>
+        <p>Akullore italiane me fëstëkë të grimcuar sipër.</p>
+        <p>3.00 €</p>
+    </article>
+
+    <article>
+        	<img src="foto/tortino.jpg" alt="Kek me çokollatë të shkrirë në mes">
+    <h3>Tortino al cioccolato</h3>
+    <p>Kek i ngrohtë me çokollatë të shkrirë në mes.</p>
+    <p>4.50 €</p>
+</article>
+</section>
+<section id="pije">
+    <h2>Pije</h2>
+
+    <ul class="lista-pijeve">
+        <li><span>Limonadë shtëpie</span><strong>2.50 €</strong></li>
+        <li><span>Ujë mineral</span><strong>1.50 €</strong></li>
+        <li><span>Lëng portokalli i freskët</span><strong>3.00 €</strong></li>
+<li><span>Çaj i ftohtë me pjeshkë</span><strong>2.00 €</strong></li>
+<li><span>Coca-Cola</span><strong>2.00 €</strong></li>
+        <li><span>Espresso</span><strong>1.00 €</strong></li>
+        <li><span>Cappuccino</span><strong>1.50 €</strong></li>
+    </ul>
+</section>
+</main>
      <footer class="footer">
         <p>&copy; 2026 Bellissimo Restorant</p>
         <address>

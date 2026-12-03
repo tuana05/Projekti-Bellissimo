@@ -81,3 +81,54 @@ main article p:first-of-type {
     margin: 0 16px 16px;
     line-height: 1.4;
 }
+@media (min-width: 801px) {
+    #embelsira article {
+        flex-basis: calc((100% - 16px) / 2);
+    }
+}
+.lista-pijeve {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+    padding: 0 20px;
+    list-style: none;
+    background-color: #f7f2e8;
+    border: 1px solid #c59b43;
+    border-radius: 12px;
+}
+
+.lista-pijeve li {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 0;
+}
+
+.lista-pijeve li + li {
+    border-top: 1px solid #ded3b9;
+}
+.filtrat {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.filtrat button {
+    padding: 8px 18px;
+    border: 1px solid #c59b43;
+    border-radius: 20px;
+    background-color: #f7f2e8;
+    color: #1b3b2b;
+    font: inherit;
+    cursor: pointer;
+}
+
+.filtrat button[aria-pressed="true"] {
+    background-color: #1b3b2b;
+    color: white;
+}
+
+main > section[hidden] {
+    display: none;
+}
