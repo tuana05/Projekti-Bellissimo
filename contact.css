@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    background-color: #faf7ef;
+    color: #1b3b2b;
+}
+
+.kontakti {
+    max-width: 1050px;
+    margin: 40px auto;
+    padding: 0 24px;
+}
+
+.kontakti h1 {
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+.kontakt-rreshti {
+    display: flex;
+    gap: 24px;
+}
+
+.kontakt-info,
+.kontakt-forma {
+    flex: 1;
+    min-width: 0;
+    padding: 24px;
+    background-color: #fffaf0;
+    border: 1px solid #c59b43;
+    border-radius: 12px;
+}
+
+.kontakt-rreshti h2 {
+    margin-top: 0;
+}
+
+.kontakt-info img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.kontakt-info address {
+    margin-top: 18px;
+    font-style: normal;
+    line-height: 1.6;
+}
+
+.kontakt-info a {
+    color: inherit;
+}
+
+.kontakt-forma form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.kontakt-forma label {
+    font-weight: bold;
+}
+
+.kontakt-forma input,
+.kontakt-forma textarea {
+    padding: 10px 12px;
+    margin-bottom: 8px;
+    border: 1px solid #a89c83;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.kontakt-forma textarea {
+    resize: vertical;
+}
+
+.kontakt-forma button {
+    padding: 12px 18px;
+    border: 0;
+    border-radius: 20px;
+    background-color: #1b3b2b;
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    .kontakt-rreshti {
+        flex-direction: column;
+    }
+}
