@@ -132,3 +132,77 @@ main article p:first-of-type {
 main > section[hidden] {
     display: none;
 }
+body {
+    background-color: #faf7ef;
+}
+.grupi-pijeve {
+    flex: 1 1 280px;
+    min-width: 0;
+}
+@media (min-width: 801px) {
+    #pjata-kryesore article {
+        flex-basis: calc((100% - 16px) / 2);
+    }
+}
+.kerkimi-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-width: 400px;
+    margin-bottom: 16px;
+}
+
+.kerkimi-menu input {
+    padding: 10px 14px;
+    border: 1px solid #c59b43;
+    border-radius: 12px;
+    background-color: #fffaf0;
+    font: inherit;
+}
+
+main [hidden] {
+    display: none;
+}
+.zgjedhja-shefit {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    margin-bottom: 24px;
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: #1b3b2b;
+    color: #faf7ef;
+}
+
+.zgjedhja-shefit > div {
+    flex: 1 1 240px;
+    padding: 24px;
+}
+
+.zgjedhja-shefit img {
+    flex: 1 1 280px;
+    width: 100%;
+    min-width: 0;
+    max-height: 220px;
+    object-fit: cover;
+}
+
+.zgjedhja-shefit button {
+    padding: 8px 16px;
+    border: 0;
+    border-radius: 20px;
+    background-color: #faf7ef;
+    color: #1b3b2b;
+    font: inherit;
+    cursor: pointer;
+}
+.etiketa {
+    display: block;
+    width: fit-content;
+    margin-top: 6px;
+    padding: 3px 9px;
+    border-radius: 12px;
+    background-color: #e8d4a0;
+    color: #1b3b2b;
+    font-size: 0.75rem;
+}

@@ -27,20 +27,32 @@
         </header>
     <main>
         <h1>Menuja</h1>
+        <aside class="zgjedhja-shefit">
+    <div>
+        <h2>Zgjedhja e shefit</h2>
+        <p>Linguine me karkaleca · 10.50 €</p>
+        <button type="button" id="shiko-pjaten">Shiko pjatën</button>
+    </div>
+    <img src="foto/linguine-karkaleca.jpg" alt="Linguine me karkaleca dhe domate qershi">
+</aside>
+        
         <div class="filtrat" role="group" aria-label="Filtro menunë sipas kategorisë">
     <button type="button" aria-pressed="true">Të gjitha</button>
     <button type="button" aria-pressed="false">Antipasta</button>
+    <button type="button" aria-pressed="false">Sallata</button>
     <button type="button" aria-pressed="false">Pica</button>
     <button type="button" aria-pressed="false">Pasta</button>
+    <button type="button" aria-pressed="false">Pjata kryesore</button>
     <button type="button" aria-pressed="false">Ëmbëlsira</button>
     <button type="button" aria-pressed="false">Pije</button>
 </div>
+
         <section id="antipasta">
     <h2>Antipasta</h2>
 
     <article>
         <img src="foto/bruskete.jpg" alt="Brusketë me domate dhe borzilok">
-        <h3>Brusketë me domate</h3>
+       	<h3>Brusketë me domate <span class="etiketa">E preferuara</span></h3>
         <p>Bukë e thekur me domate të freskëta, hudhër, borzilok dhe vaj ulliri.</p>
         <p>3.50 €</p>
     </article>
@@ -51,14 +63,56 @@
         <p>Domate dhe mocarela të freskëta me borzilok dhe vaj ulliri.</p>
         <p>4.50 €</p>
     </article>
+    <article>
+    <img src="foto/arancini.jpg" alt="Arancini me mocarela dhe salcë domatesh">
+    <h3>Arancini</h3>
+    <p>Toptha krokantë orizi me mocarela, të shërbyer me salcë domatesh.</p>
+    <p>4.50 €</p>
+</article>
+
+<article>
+    <img src="foto/focaccia.jpg" alt="Focaccia e prerë në copa me rozmarinë">
+    <h3>Focaccia me rozmarinë</h3>
+    <p>Bukë italiane e pjekur me rozmarinë, vaj ulliri dhe kripë deti.</p>
+    <p>3.00 €</p>
+</article>
+    </section>
+<section id="sallata">
+    <h2>Sallata</h2>
+
+    <article>
+        <img src="foto/sallate-me-rukola.jpg" alt="Sallatë me rukola, domate qershi dhe parmixhano">
+        <h3>Sallatë me rukola</h3>
+        <p>Rukola, domate qershi dhe petë parmixhano me vaj ulliri e limon.</p>
+        <p>4.50 €</p>
+    </article>
+
+    <article>
+        <h3>Sallatë me pulë <span class="etiketa">E preferuara</span></h3>
+        	<img src="foto/sallate-me-pule.jpg" alt="Sallatë jeshile me pulë në skarë dhe bukë të thekur">
+        <p>Sallatë jeshile me pulë në skarë, bukë të thekur dhe salcë kremoze.</p>
+        <p>6.00 €</p>
+    </article>
+
+    <article>
+        <img src="foto/sallate-mesdhetare.jpg" alt="Sallatë me domate, kastravec, ullinj dhe djathë të bardhë">
+        <h3>Sallatë mesdhetare</h3>
+        <p>Domate, kastravec, ullinj, qepë të kuqe dhe djathë i bardhë.</p>
+        <p>5.00 €</p>
+    </article>
 </section>
+
+
 
         <section>
             <h2>Pica</h2>
 
             <article>
                 <img src="foto/margherita.jpg" alt="Pica Margherita me mocarela dhe borzilok">
-                <h3>Margherita</h3>
+               <h3>
+    Margherita
+    <span class="etiketa">E preferuara</span>
+</h3>
                 <p>Salcë domatesh, mocarela dhe borzilok i freskët.</p>
                 <p>5.00 €</p>
             </article>
@@ -94,6 +148,26 @@
     <p>Salcë domatesh, mocarela, speca, kungulleshka dhe qepë të kuqe.</p>
     <p>6.50 €</p>
 </article>
+<article>
+    <img src="foto/prosciutto-rucola.jpg" alt="Picë me proshutë, rukola dhe parmixhano">
+    <h3>Prosciutto e Rucola</h3>
+    <p>Salcë domatesh, mocarela, proshutë e tharë, rukola dhe parmixhano.</p>
+    <p>8.50 €</p>
+</article>
+
+<article>
+    <img src="foto/burrata.jpg" alt="Picë me burrata, domate qershi dhe borzilok">
+    <h3>Burrata</h3>
+    <p>Salcë domatesh, burrata kremoze, domate qershi dhe borzilok.</p>
+    <p>9.00 €</p>
+</article>
+
+<article>
+    <img src="foto/tonno-cipolla.jpg" alt="Picë me ton dhe qepë të kuqe">
+    <h3>Tonno e Cipolla</h3>
+    <p>Salcë domatesh, mocarela, ton dhe qepë të kuqe.</p>
+    <p>7.50 €</p>
+</article>
         </section>
     
     <section>
@@ -107,7 +181,7 @@
     </article>
     <article>
         <img src="foto/spaghetti-carbonara.jpg" alt="Spaghetti Carbonara me pecorino dhe piper të zi">
-    <h3>Spaghetti Carbonara</h3>
+    	<h3>Spaghetti Carbonara <span class="etiketa">E preferuara</span></h3>
     <p>Spaghetti me vezë, pecorino, guanciale dhe piper të zi.</p>
     <p>8.00 €</p>
 </article>
@@ -118,13 +192,66 @@
     <p>Tagliatelle me kërpudha, pana dhe parmixhano.</p>
     <p>7.50 €</p>
 </article>
+<article>
+    <img src="foto/lasagna.jpg" alt="Lasagna e pjekur me mish viçi dhe beshamel">
+    <h3>Lasagna</h3>
+    <p>Shtresa paste me salcë mishi viçi, beshamel dhe parmixhano.</p>
+    <p>8.50 €</p>
+</article>
+
+<article>
+    <img src="foto/ravioli-spinaq.jpg" alt="Ravioli me spinaq, rikota dhe gjethe sherebele">
+    <h3>Ravioli me spinaq e rikota</h3>
+    <p>Ravioli të mbushur me spinaq dhe rikota, me gjalpë e sherebelë.</p>
+    <p>8.00 €</p>
+</article>
+
+<article id="linguine-karkaleca">
+    <img src="foto/linguine-karkaleca.jpg" alt="Linguine me karkaleca deti dhe domate qershi">
+    <h3>Linguine me karkaleca</h3>
+    <p>Linguine me karkaleca deti, domate qershi, hudhër dhe majdanoz.</p>
+    <p>10.50 €</p>
+</article>
 </section>
+
+    <section id="pjata-kryesore">
+    <h2>Pjata kryesore</h2>
+
+    <article>
+        	<img src="foto/pule-me-limon.jpg" alt="Pulë me limon dhe perime të pjekura">
+        <h3>Pulë me limon</h3>
+        <p>Fileto pule me salcë limoni, rozmarinë dhe perime të pjekura.</p>
+        <p>9.50 €</p>
+    </article>
+
+    <article>
+        	<img src="foto/salmon-ne-skare.jpg" alt="Salmon në skarë me limon dhe patate">
+        <h3>Salmon në skarë <span class="etiketa">E preferuara</span></h3>
+        <p>Fileto salmoni me limon dhe patate të pjekura.</p>
+        <p>13.50 €</p>
+    </article>
+
+    <article>
+        	<img src="foto/rizoto-me-kerpudha.jpg" alt="Rizoto me kërpudha dhe parmixhano">
+        <h3>Rizoto me kërpudha</h3>
+        <p>Oriz kremoz me kërpudha, parmixhano dhe majdanoz.</p>
+        <p>8.50 €</p>
+    </article>
+
+    <article>
+        	<img src="foto/biftek-me-patate.jpg" alt="Biftek viçi me patate dhe salcë piperi">
+        <h3>Biftek me patate</h3>
+        <p>Biftek viçi në skarë me patate dhe salcë piperi.</p>
+        <p>14.00 €</p>
+    </article>
+</section>
+
 <section id="embelsira">
     <h2>Ëmbëlsira</h2>
 
     <article>
         	<img src="foto/tiramisu.jpg" alt="Tiramisu me shtresa kremi dhe kakao">
-        <h3>Tiramisu</h3>
+        <h3>Tiramisu <span class="etiketa">E preferuara</span></h3>
         <p>Biskota me kafe, krem mascarpone dhe kakao.</p>
         <p>4.00 €</p>
     </article>
@@ -149,19 +276,49 @@
     <p>Kek i ngrohtë me çokollatë të shkrirë në mes.</p>
     <p>4.50 €</p>
 </article>
+<article>
+    <img src="foto/crepes.jpg" alt="Crêpes me çokollatë dhe dredhëza të freskëta">
+    <h3>Crêpes me çokollatë e dredhëza</h3>
+    <p>Petulla të holla me krem çokollate dhe dredhëza të freskëta.</p>
+    <p>4.00 €</p>
+</article>
+
+<article>
+    <img src="foto/crostata-limone.jpg" alt="Tartë italiane me krem limoni">
+    <h3>Crostata al limone</h3>
+    <p>Tartë me petë krokante dhe krem limoni.</p>
+    <p>3.50 €</p>
+</article>
 </section>
 <section id="pije">
     <h2>Pije</h2>
 
+   <div class="grupi-pijeve">
+    <h3>Pije të ftohta</h3>
     <ul class="lista-pijeve">
-        <li><span>Limonadë shtëpie</span><strong>2.50 €</strong></li>
+        <li>
+    <span>Limonadë shtëpie <span class="etiketa">E preferuara</span></span>
+    <strong>2.50 €</strong>
+</li>
         <li><span>Ujë mineral</span><strong>1.50 €</strong></li>
+        <li><span>Ujë natyral pa gaz</span><strong>1.00 €</strong></li>
         <li><span>Lëng portokalli i freskët</span><strong>3.00 €</strong></li>
-<li><span>Çaj i ftohtë me pjeshkë</span><strong>2.00 €</strong></li>
-<li><span>Coca-Cola</span><strong>2.00 €</strong></li>
-        <li><span>Espresso</span><strong>1.00 €</strong></li>
-        <li><span>Cappuccino</span><strong>1.50 €</strong></li>
+        <li><span>Lëng molle</span><strong>2.00 €</strong></li>
+        <li><span>Ice Tea (pjeshkë)</span><strong>2.00 €</strong></li>
+        <li><span>Coca-Cola</span><strong>2.00 €</strong></li>
     </ul>
+</div>
+
+<div class="grupi-pijeve">
+    <h3>Pije të ngrohta</h3>
+    <ul class="lista-pijeve">
+        <li><span>Espresso</span><strong>1.00 €</strong></li>
+        <li><span>Macchiato</span><strong>1.20 €</strong></li>
+        <li><span>Cappuccino</span><strong>1.50 €</strong></li>
+        <li><span>Çaj mente</span><strong>1.50 €</strong></li>
+        <li><span>Çokollatë e nxehtë</span><strong>2.80 €</strong></li>
+    </ul>
+</div>
 </section>
 </main>
      <footer class="footer">
